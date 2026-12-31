@@ -13,7 +13,7 @@ Resources:
     Properties:
       CodeUri: historical-data-migrator-lambda/
       Handler: app.lambda_handler
-      Runtime: python3.8
+      Runtime: python3.13
       Role: <your lambda function execution arn string>
       ReservedConcurrentExecutions: 50
       Environment:
